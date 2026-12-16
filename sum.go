@@ -9,6 +9,4 @@ func main() {
 	fmt.Scan(&first, &second)
 
 	fmt.Println("Sum:", first+second)
-	fmt.Println("Difference:", first-second)
-	fmt.Println("Product:", first*second)
 }
